@@ -1,0 +1,11 @@
+{
+  "name": "memory-glow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A live holiday memory tree with guest photo submissions and a private organizer dashboard.",
+  "scripts": {
+    "test": "node tests/guest.test.mjs && node tests/projection.test.mjs && node tests/integration.test.mjs"
+  },
+  "engines": {"node": ">=20"}
+}
